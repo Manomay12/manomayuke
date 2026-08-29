@@ -1,4 +1,4 @@
-﻿import { useRef } from 'react'
+import { useRef } from 'react'
 import { Canvas, useFrame } from '@react-three/fiber'
 import * as THREE from 'three'
 
@@ -149,7 +149,7 @@ export default function Projects() {
                 <span key={t} className="badge badge-purple">{t}</span>
               ))}
             </div>
-            <a href="https://github.com/Manomay12" target="_blank" rel="noopener noreferrer" className="btn-secondary" style={{ display: 'inline-flex', fontSize: '0.82rem', padding: '0.6rem 1.2rem' }}>
+            <a href="https://github.com/Manomay12/Jargon-Translator" target="_blank" rel="noopener noreferrer" className="btn-secondary" style={{ display: 'inline-flex', fontSize: '0.82rem', padding: '0.6rem 1.2rem' }}>
               View Project →
             </a>
           </div>
